@@ -1,0 +1,306 @@
+/* Style For All*/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7ff;
+  color: #222;
+}
+
+/* Grid Structure */
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "nav"
+    "main"
+    "footer";
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh;
+}
+
+/* Styles For Header */
+
+header {
+  grid-area: header;
+  background:  white;
+  color: black;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+header .subtitle {
+  font-size: 1rem;
+  color: lightslategray;
+  margin-top: 5px;
+}
+
+/* Navigation Bar Styles */
+
+nav {
+  grid-area: nav;
+  background: #000;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+/* When Button Hovered Styles */
+
+nav a:hover {
+  color: red;
+  text-decoration: underline;
+}
+
+/* Main Styles */
+
+main {
+  grid-area: main;
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Footer Styles */
+
+footer {
+  grid-area: footer;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+}
+
+/*
+ About Me Page
+ */
+
+.about-container {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+  flex: 2;
+}
+
+/* Styles For Photo Both For Position And Quaries */
+
+.about-photo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-photo img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 3px solid #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+}
+
+/* Info Boxes */
+.info-box {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.info-box h2 {
+  margin-top: 0;
+  color: #000;
+  border-bottom: 1px solid #000;
+  padding-bottom: 6px;
+}
+
+.about-page main p {
+  border-bottom: 1px solid #000;
+  padding-bottom: 6px;
+  margin: 6px 0;
+}
+
+/* 
+   CV Page
+ */
+
+.cv-page main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;       
+  gap: 30px;            
+  text-align: center;
+}
+
+/* Section Styles */
+.cv-page section {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 0 auto;            
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+
+.cv-page section:first-of-type {
+  margin-top: 60px;    
+}
+
+/* Section Titles Styles */
+.cv-page section h2,
+.cv-page section h3 {
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  border-bottom: 1px solid #000;
+  padding-bottom: 6px;
+  display: inline-block;
+}
+
+/* Paragraphs Styles */
+.cv-page section p {
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+/* Lists Styles */
+.cv-page section ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.cv-page section li {
+  margin: 6px 0;
+}
+
+/* Highlight For Bold Styles */
+.cv-page section strong {
+  color: black;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cv-page section {
+    padding: 20px;
+    max-width: 95%;
+  }
+
+  .cv-page section h2 {
+    font-size: 1.3rem;
+  }
+}
+
+
+
+
+
+/*
+   PORTFOLIO PAGE
+ */
+
+.portfolio-page section {
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive With Quaries */
+
+@media (min-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+
+
+
+  /* Photo Styles */
+  }
+.about-photo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-photo img {
+  width: 100%;
+  max-width: 400px;             
+  border-radius: 10px;
+  border: 3px solid #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+  transition: all 0.3s ease;     
+}
+
+/*  Media Queries For Photo  */
+
+@media (min-width: 376px) and (max-width: 768px) {
+  .about-photo img {
+    max-width: 300px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-photo img {
+    max-width: 350px;
+  }
+}
+
+@media (min-width: 1025px) {
+  .about-photo img {
+    max-width: 450px;
+  }
+}
+
+}
+
+@media (min-width: 1024px) {
+  main {
+    max-width: 1000px;
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+  }
+}
+
